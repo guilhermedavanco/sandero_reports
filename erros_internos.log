@@ -1,0 +1,56 @@
+2026-11-26 16:40:48,644 | ERROR | Erro interno na consulta do pedido 554088
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 176, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 91, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 16:40:48,648 | ERROR | Erro interno na consulta do pedido 562460
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 176, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 91, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 16:49:51,744 | ERROR | Falha na consulta Oracle do pedido 554088
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 177, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 92, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 16:49:51,748 | ERROR | Falha na consulta Oracle do pedido 562460
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 177, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 92, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 16:55:05,806 | ERROR | Falha na consulta Oracle do pedido 554088
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 177, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 92, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 16:55:05,807 | ERROR | Falha na consulta Oracle do pedido 562460
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 177, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 92, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 17:02:42,411 | ERROR | Falha na consulta Oracle do pedido 554088
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 177, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 92, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
+2026-11-26 17:02:42,415 | ERROR | Falha na consulta Oracle do pedido 562460
+Traceback (most recent call last):
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 177, in buscar_dados_por_id
+    conexao = conectar_oracle()
+  File "c:\Vs_Code\Fat_Bolet\Boletos\NF.py", line 92, in conectar_oracle
+    raise RuntimeError("Configuração de acesso indisponível.")
+RuntimeError: Configuração de acesso indisponível.
